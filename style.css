@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --blue-main: #3347B0;
+    --text-color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: var(--blue-main);
+    color: white;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area, .btn-sair {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.logo-area { font-size: 1.5rem; }
+.btn-sair { font-size: 1.4rem; cursor: pointer; }
+
+/* Main */
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 0;
+}
+
+.hero-left h1 {
+    font-size: 3.5rem;
+    color: var(--text-color);
+    line-height: 1.1;
+    max-width: 450px;
+}
+
+.highlight { color: var(--blue-main); }
+
+.hero-right {
+    display: flex;
+    align-items: flex-end;
+    gap: 60px;
+}
+
+/* Cards de Curso */
+.course-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.card {
+    background-color: var(--blue-main);
+    color: white;
+    width: 320px;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 2.2rem;
+    font-weight: bold;
+    /* Sombra sólida igual ao Figma */
+    box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.1);
+}
+
+/* Espaçadores para suas imagens */
+.placeholder-icon { width: 40px; height: 40px; }
+.devices-area { margin-top: 40px; min-height: 200px; }
+.student-area { min-width: 200px; }
+
+/* Footer */
+.footer {
+    background-color: var(--blue-main);
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.socials { display: flex; gap: 12px; }
+
+.circle {
+    width: 35px;
+    height: 35px;
+    border: 2px solid white;
+    border-radius: 50%;
+}
